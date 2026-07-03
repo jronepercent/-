@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Airbnb Property Investment Workbook</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="appbar">
+      <strong>Airbnb Property Investment Workbook</strong>
+      <span id="counter"></span>
+      <nav>
+        <button id="prevBtn" type="button">ย้อนกลับ</button>
+        <button id="tocBtn" type="button">สารบัญ</button>
+        <button id="nextBtn" type="button">ถัดไป</button>
+        <button id="pdfBtn" type="button">Export PDF</button>
+        <button id="resetBtn" class="danger" type="button">รีเซ็ตคำตอบ</button>
+      </nav>
+    </header>
+    <main id="page" class="paper"></main>
+    <dialog id="tocDialog">
+      <header><h2>สารบัญ</h2><button id="closeTocBtn" type="button">ปิด</button></header>
+      <div id="tocList"></div>
+    </dialog>
+    <div id="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
